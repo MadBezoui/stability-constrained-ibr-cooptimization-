@@ -1,0 +1,304 @@
+{
+ "u": [
+  -0.5221639364841753,
+  1.0,
+  1.000000000000002,
+  75.88503588340275,
+  0.15,
+  0.6
+ ],
+ "eps": [
+  0.0001,
+  0.01,
+  0.1
+ ],
+ "K": 6,
+ "cases": [
+  {
+   "xi": [
+    0.6,
+    1.0,
+    1.0,
+    0.15
+   ],
+   "n_events": {
+    "fault_islanding": 7,
+    "unintentional_islanding": 2,
+    "pv_bus_fault": 7
+   },
+   "ok": {
+    "fault_islanding": true,
+    "unintentional_islanding": true,
+    "pv_bus_fault": true
+   },
+   "margin_state_ms": {
+    "fault_islanding": 0.28998000203884544,
+    "unintentional_islanding": 0.8016822669418673,
+    "pv_bus_fault": 0.07205820266790398
+   },
+   "same": {
+    "0.0001": {
+     "fault_islanding": 6,
+     "unintentional_islanding": 6,
+     "pv_bus_fault": 6
+    },
+    "0.01": {
+     "fault_islanding": 6,
+     "unintentional_islanding": 6,
+     "pv_bus_fault": 1
+    },
+    "0.1": {
+     "fault_islanding": 0,
+     "unintentional_islanding": 1,
+     "pv_bus_fault": 0
+    }
+   },
+   "same_names": {
+    "0.0001": {
+     "fault_islanding": 6,
+     "unintentional_islanding": 6,
+     "pv_bus_fault": 6
+    },
+    "0.01": {
+     "fault_islanding": 6,
+     "unintentional_islanding": 6,
+     "pv_bus_fault": 6
+    },
+    "0.1": {
+     "fault_islanding": 6,
+     "unintentional_islanding": 6,
+     "pv_bus_fault": 6
+    }
+   }
+  },
+  {
+   "xi": [
+    0.6310885012919897,
+    1.0129343139741314,
+    1.2471469934062525,
+    0.10175132091046046
+   ],
+   "n_events": {
+    "fault_islanding": 7,
+    "unintentional_islanding": 2,
+    "pv_bus_fault": 7
+   },
+   "ok": {
+    "fault_islanding": true,
+    "unintentional_islanding": true,
+    "pv_bus_fault": true
+   },
+   "margin_state_ms": {
+    "fault_islanding": 0.10425270845419732,
+    "unintentional_islanding": 0.919895995108817,
+    "pv_bus_fault": 0.2828630148117668
+   },
+   "same": {
+    "0.0001": {
+     "fault_islanding": 6,
+     "unintentional_islanding": 6,
+     "pv_bus_fault": 6
+    },
+    "0.01": {
+     "fault_islanding": 5,
+     "unintentional_islanding": 6,
+     "pv_bus_fault": 1
+    },
+    "0.1": {
+     "fault_islanding": 0,
+     "unintentional_islanding": 1,
+     "pv_bus_fault": 0
+    }
+   },
+   "same_names": {
+    "0.0001": {
+     "fault_islanding": 6,
+     "unintentional_islanding": 6,
+     "pv_bus_fault": 6
+    },
+    "0.01": {
+     "fault_islanding": 6,
+     "unintentional_islanding": 6,
+     "pv_bus_fault": 6
+    },
+    "0.1": {
+     "fault_islanding": 6,
+     "unintentional_islanding": 6,
+     "pv_bus_fault": 6
+    }
+   }
+  },
+  {
+   "xi": [
+    0.4710947712418302,
+    1.0371653011234057,
+    0.6996313875713189,
+    0.1291024905594143
+   ],
+   "n_events": {
+    "fault_islanding": 7,
+    "unintentional_islanding": 2,
+    "pv_bus_fault": 7
+   },
+   "ok": {
+    "fault_islanding": true,
+    "unintentional_islanding": true,
+    "pv_bus_fault": true
+   },
+   "margin_state_ms": {
+    "fault_islanding": 0.03829804293144434,
+    "unintentional_islanding": 0.6101492021845729,
+    "pv_bus_fault": 0.13747261577378822
+   },
+   "same": {
+    "0.0001": {
+     "fault_islanding": 6,
+     "unintentional_islanding": 6,
+     "pv_bus_fault": 6
+    },
+    "0.01": {
+     "fault_islanding": 0,
+     "unintentional_islanding": 6,
+     "pv_bus_fault": 2
+    },
+    "0.1": {
+     "fault_islanding": 0,
+     "unintentional_islanding": 1,
+     "pv_bus_fault": 0
+    }
+   },
+   "same_names": {
+    "0.0001": {
+     "fault_islanding": 6,
+     "unintentional_islanding": 6,
+     "pv_bus_fault": 6
+    },
+    "0.01": {
+     "fault_islanding": 6,
+     "unintentional_islanding": 6,
+     "pv_bus_fault": 6
+    },
+    "0.1": {
+     "fault_islanding": 5,
+     "unintentional_islanding": 6,
+     "pv_bus_fault": 6
+    }
+   }
+  },
+  {
+   "xi": [
+    0.6173664122137404,
+    1.0023034216639761,
+    0.8972971603301441,
+    0.138123661093088
+   ],
+   "n_events": {
+    "fault_islanding": 7,
+    "unintentional_islanding": 2,
+    "pv_bus_fault": 7
+   },
+   "ok": {
+    "fault_islanding": true,
+    "unintentional_islanding": true,
+    "pv_bus_fault": true
+   },
+   "margin_state_ms": {
+    "fault_islanding": 0.4345832234205602,
+    "unintentional_islanding": 0.966074892720684,
+    "pv_bus_fault": 0.05951297289070112
+   },
+   "same": {
+    "0.0001": {
+     "fault_islanding": 6,
+     "unintentional_islanding": 6,
+     "pv_bus_fault": 6
+    },
+    "0.01": {
+     "fault_islanding": 5,
+     "unintentional_islanding": 6,
+     "pv_bus_fault": 5
+    },
+    "0.1": {
+     "fault_islanding": 0,
+     "unintentional_islanding": 1,
+     "pv_bus_fault": 0
+    }
+   },
+   "same_names": {
+    "0.0001": {
+     "fault_islanding": 6,
+     "unintentional_islanding": 6,
+     "pv_bus_fault": 6
+    },
+    "0.01": {
+     "fault_islanding": 6,
+     "unintentional_islanding": 6,
+     "pv_bus_fault": 6
+    },
+    "0.1": {
+     "fault_islanding": 6,
+     "unintentional_islanding": 6,
+     "pv_bus_fault": 6
+    }
+   }
+  },
+  {
+   "xi": [
+    0.5388770811193765,
+    1.0722980963201707,
+    0.800877712855018,
+    0.13210279121387014
+   ],
+   "n_events": {
+    "fault_islanding": 7,
+    "unintentional_islanding": 2,
+    "pv_bus_fault": 7
+   },
+   "ok": {
+    "fault_islanding": true,
+    "unintentional_islanding": true,
+    "pv_bus_fault": true
+   },
+   "margin_state_ms": {
+    "fault_islanding": 0.02069462423622781,
+    "unintentional_islanding": 0.2963867972480898,
+    "pv_bus_fault": 0.033591214206751374
+   },
+   "same": {
+    "0.0001": {
+     "fault_islanding": 6,
+     "unintentional_islanding": 6,
+     "pv_bus_fault": 6
+    },
+    "0.01": {
+     "fault_islanding": 4,
+     "unintentional_islanding": 3,
+     "pv_bus_fault": 1
+    },
+    "0.1": {
+     "fault_islanding": 0,
+     "unintentional_islanding": 1,
+     "pv_bus_fault": 0
+    }
+   },
+   "same_names": {
+    "0.0001": {
+     "fault_islanding": 6,
+     "unintentional_islanding": 6,
+     "pv_bus_fault": 6
+    },
+    "0.01": {
+     "fault_islanding": 6,
+     "unintentional_islanding": 6,
+     "pv_bus_fault": 6
+    },
+    "0.1": {
+     "fault_islanding": 6,
+     "unintentional_islanding": 6,
+     "pv_bus_fault": 6
+    }
+   }
+  }
+ ],
+ "wall": 48.229328870773315
+}

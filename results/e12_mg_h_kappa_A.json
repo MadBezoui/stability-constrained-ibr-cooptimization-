@@ -1,0 +1,1970 @@
+[
+ {
+  "design": "local",
+  "h": 0.002,
+  "kscale": 0.5,
+  "c": [
+   -12.935391032908258,
+   -0.0005762233717092613,
+   0.004471142404409267,
+   -0.0017900090426650195,
+   -1.9537096097722326,
+   0.15467895951413735,
+   -0.09841322666878427,
+   0.3092340261818735
+  ],
+  "maxc": 0.3092340261818735,
+  "vals": {
+   "fisl_nadir": 49.00089500452133,
+   "fisl_zenith": 50.023145195113884,
+   "fisl_vrec": 0.8845321040485863,
+   "bess_headroom": -0.49353910329082584,
+   "isl_nadir": 49.000288111685855,
+   "isl_rocof": 2.0044711424044093,
+   "pvf_vrec": 0.9098413226668784,
+   "pvf_settle": 0.06546170130909368
+  },
+  "n_events": {
+   "fault_islanding": 7,
+   "unintentional_islanding": 2,
+   "pv_bus_fault": 6
+  },
+  "events": {
+   "fault_islanding": [
+    "fault0_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "fault0_clear_open_pcc",
+    "gfm_limit_off",
+    "ffr_trigger_on",
+    "gfl_limit_off"
+   ],
+   "unintentional_islanding": [
+    "pcc_open",
+    "ffr_trigger_on"
+   ],
+   "pv_bus_fault": [
+    "fault2_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "fault2_clear",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ]
+  }
+ },
+ {
+  "design": "local",
+  "h": 0.002,
+  "kscale": 1.0,
+  "c": [
+   -12.935391032908258,
+   -0.03031600252073474,
+   -1.53055388363299e-08,
+   -0.03122360273097513,
+   -1.9768987723217037,
+   -0.19881440670620698,
+   -0.4501137985232373,
+   -0.2259852471028062
+  ],
+  "maxc": -1.53055388363299e-08,
+  "vals": {
+   "fisl_nadir": 49.01561180136549,
+   "fisl_zenith": 50.01155061383915,
+   "fisl_vrec": 0.9198814406706207,
+   "bess_headroom": -0.49353910329082584,
+   "isl_nadir": 49.01515800126037,
+   "isl_rocof": 1.9999999846944612,
+   "pvf_vrec": 0.9450113798523238,
+   "pvf_settle": 0.03870073764485969
+  },
+  "n_events": {
+   "fault_islanding": 7,
+   "unintentional_islanding": 2,
+   "pv_bus_fault": 6
+  },
+  "events": {
+   "fault_islanding": [
+    "fault0_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "fault0_clear_open_pcc",
+    "gfm_limit_off",
+    "ffr_trigger_on",
+    "gfl_limit_off"
+   ],
+   "unintentional_islanding": [
+    "pcc_open",
+    "ffr_trigger_on"
+   ],
+   "pv_bus_fault": [
+    "fault2_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "fault2_clear",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ]
+  }
+ },
+ {
+  "design": "local",
+  "h": 0.002,
+  "kscale": 2.0,
+  "c": [
+   -12.935391032908258,
+   -0.044356248741650006,
+   -0.0008365837308568214,
+   -0.045080057110567395,
+   -1.9884589480002148,
+   -0.3755605766834025,
+   -0.6234172406024363,
+   -0.4780419446277376
+  ],
+  "maxc": -0.0008365837308568214,
+  "vals": {
+   "fisl_nadir": 49.022540028555284,
+   "fisl_zenith": 50.00577052599989,
+   "fisl_vrec": 0.9375560576683403,
+   "bess_headroom": -0.49353910329082584,
+   "isl_nadir": 49.022178124370825,
+   "isl_rocof": 1.9991634162691432,
+   "pvf_vrec": 0.9623417240602437,
+   "pvf_settle": 0.026097902768613124
+  },
+  "n_events": {
+   "fault_islanding": 7,
+   "unintentional_islanding": 2,
+   "pv_bus_fault": 6
+  },
+  "events": {
+   "fault_islanding": [
+    "fault0_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "fault0_clear_open_pcc",
+    "gfm_limit_off",
+    "ffr_trigger_on",
+    "gfl_limit_off"
+   ],
+   "unintentional_islanding": [
+    "pcc_open",
+    "ffr_trigger_on"
+   ],
+   "pv_bus_fault": [
+    "fault2_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "fault2_clear",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ]
+  }
+ },
+ {
+  "design": "local",
+  "h": 0.002,
+  "kscale": 1000000000.0,
+  "c": [
+   -12.935391032908258,
+   -0.056102176592389696,
+   -0.0009058841676505835,
+   -0.05657899391522392,
+   -1.9999999999769216,
+   -0.5514672477224447,
+   -0.7668168211760873,
+   -0.6877970950436287
+  ],
+  "maxc": -0.0009058841676505835,
+  "vals": {
+   "fisl_nadir": 49.02828949695761,
+   "fisl_zenith": 50.00000000001154,
+   "fisl_vrec": 0.9551467247722445,
+   "bess_headroom": -0.49353910329082584,
+   "isl_nadir": 49.028051088296195,
+   "isl_rocof": 1.9990941158323494,
+   "pvf_vrec": 0.9766816821176088,
+   "pvf_settle": 0.015610145247818563
+  },
+  "n_events": {
+   "fault_islanding": 7,
+   "unintentional_islanding": 2,
+   "pv_bus_fault": 6
+  },
+  "events": {
+   "fault_islanding": [
+    "fault0_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "fault0_clear_open_pcc",
+    "gfm_limit_off",
+    "ffr_trigger_on",
+    "gfl_limit_off"
+   ],
+   "unintentional_islanding": [
+    "pcc_open",
+    "ffr_trigger_on"
+   ],
+   "pv_bus_fault": [
+    "fault2_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "fault2_clear",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ]
+  }
+ },
+ {
+  "design": "multistart",
+  "h": 0.002,
+  "kscale": 0.5,
+  "c": [
+   -7.519988507888128,
+   -1.5502089112510902,
+   0.005260181812088316,
+   -1.5501029302148481,
+   -1.7857885698765728,
+   0.15447844192808313,
+   -0.16975865369392884,
+   0.10509058823213208
+  ],
+  "maxc": 0.15447844192808313,
+  "vals": {
+   "fisl_nadir": 49.775051465107424,
+   "fisl_zenith": 50.107105715061714,
+   "fisl_vrec": 0.8845521558071917,
+   "bess_headroom": 0.048001149211187255,
+   "isl_nadir": 49.775104455625545,
+   "isl_rocof": 2.0052601818120883,
+   "pvf_vrec": 0.9169758653693929,
+   "pvf_settle": 0.05525452941160661
+  },
+  "n_events": {
+   "fault_islanding": 7,
+   "unintentional_islanding": 2,
+   "pv_bus_fault": 7
+  },
+  "events": {
+   "fault_islanding": [
+    "fault0_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "ffr_trigger_on",
+    "fault0_clear_open_pcc",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ],
+   "unintentional_islanding": [
+    "pcc_open",
+    "ffr_trigger_on"
+   ],
+   "pv_bus_fault": [
+    "fault2_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "ffr_trigger_on",
+    "fault2_clear",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ]
+  }
+ },
+ {
+  "design": "multistart",
+  "h": 0.002,
+  "kscale": 1.0,
+  "c": [
+   -7.519988507888128,
+   -1.5852814485284767,
+   2.4657342834188967e-09,
+   -1.5824457655154873,
+   -1.802767484055451,
+   -0.19901526444158546,
+   -0.5232523600728844,
+   -0.44745470568104617
+  ],
+  "maxc": 2.4657342834188967e-09,
+  "vals": {
+   "fisl_nadir": 49.791222882757744,
+   "fisl_zenith": 50.098616257972274,
+   "fisl_vrec": 0.9199015264441586,
+   "bess_headroom": 0.048001149211187255,
+   "isl_nadir": 49.79264072426424,
+   "isl_rocof": 2.0000000024657343,
+   "pvf_vrec": 0.9523252360072885,
+   "pvf_settle": 0.027627264715947692
+  },
+  "n_events": {
+   "fault_islanding": 7,
+   "unintentional_islanding": 2,
+   "pv_bus_fault": 7
+  },
+  "events": {
+   "fault_islanding": [
+    "fault0_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "ffr_trigger_on",
+    "fault0_clear_open_pcc",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ],
+   "unintentional_islanding": [
+    "pcc_open",
+    "ffr_trigger_on"
+   ],
+   "pv_bus_fault": [
+    "fault2_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "ffr_trigger_on",
+    "fault2_clear",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ]
+  }
+ },
+ {
+  "design": "multistart",
+  "h": 0.002,
+  "kscale": 2.0,
+  "c": [
+   -7.519988507888128,
+   -1.5978484998235558,
+   -0.000635183778829429,
+   -1.5907880188119918,
+   -1.8103023628734434,
+   -0.3757621175465553,
+   -0.6999992131963895,
+   -0.7237273526376354
+  ],
+  "maxc": -0.000635183778829429,
+  "vals": {
+   "fisl_nadir": 49.795394009405996,
+   "fisl_zenith": 50.09484881856328,
+   "fisl_vrec": 0.9375762117546556,
+   "bess_headroom": 0.048001149211187255,
+   "isl_nadir": 49.79892424991178,
+   "isl_rocof": 1.9993648162211706,
+   "pvf_vrec": 0.969999921319639,
+   "pvf_settle": 0.013813632368118231
+  },
+  "n_events": {
+   "fault_islanding": 7,
+   "unintentional_islanding": 2,
+   "pv_bus_fault": 7
+  },
+  "events": {
+   "fault_islanding": [
+    "fault0_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "ffr_trigger_on",
+    "fault0_clear_open_pcc",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ],
+   "unintentional_islanding": [
+    "pcc_open",
+    "ffr_trigger_on"
+   ],
+   "pv_bus_fault": [
+    "fault2_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "ffr_trigger_on",
+    "fault2_clear",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ]
+  }
+ },
+ {
+  "design": "multistart",
+  "h": 0.002,
+  "kscale": 1000000000.0,
+  "c": [
+   -7.519988507888128,
+   -1.6001336271879296,
+   -0.0006681359396480957,
+   -1.5944140808135359,
+   -1.8160320221066115,
+   -0.5525083951843635,
+   -0.8767243837758532,
+   -0.999999998977337
+  ],
+  "maxc": -0.0006681359396480957,
+  "vals": {
+   "fisl_nadir": 49.79720704040677,
+   "fisl_zenith": 50.091983988946694,
+   "fisl_vrec": 0.9552508395184364,
+   "bess_headroom": 0.048001149211187255,
+   "isl_nadir": 49.800066813593965,
+   "isl_rocof": 1.999331864060352,
+   "pvf_vrec": 0.9876724383775853,
+   "pvf_settle": 5.11331460347796e-11
+  },
+  "n_events": {
+   "fault_islanding": 7,
+   "unintentional_islanding": 2,
+   "pv_bus_fault": 7
+  },
+  "events": {
+   "fault_islanding": [
+    "fault0_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "ffr_trigger_on",
+    "fault0_clear_open_pcc",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ],
+   "unintentional_islanding": [
+    "pcc_open",
+    "ffr_trigger_on"
+   ],
+   "pv_bus_fault": [
+    "fault2_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "ffr_trigger_on",
+    "fault2_clear",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ]
+  }
+ },
+ {
+  "design": "rob12",
+  "h": 0.002,
+  "kscale": 0.5,
+  "c": [
+   -7.073505067719792,
+   -1.605365380881409,
+   -0.027439284402993813,
+   -1.6002692574377875,
+   -1.829455968669663,
+   0.1544784541573041,
+   -0.17336918596743467,
+   0.10509058802057547
+  ],
+  "maxc": 0.1544784541573041,
+  "vals": {
+   "fisl_nadir": 49.800134628718894,
+   "fisl_zenith": 50.08527201566517,
+   "fisl_vrec": 0.8845521545842696,
+   "bess_headroom": 0.09264949322802074,
+   "isl_nadir": 49.802682690440705,
+   "isl_rocof": 1.9725607155970062,
+   "pvf_vrec": 0.9173369185967435,
+   "pvf_settle": 0.055254529401028776
+  },
+  "n_events": {
+   "fault_islanding": 7,
+   "unintentional_islanding": 2,
+   "pv_bus_fault": 7
+  },
+  "events": {
+   "fault_islanding": [
+    "fault0_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "ffr_trigger_on",
+    "fault0_clear_open_pcc",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ],
+   "unintentional_islanding": [
+    "pcc_open",
+    "ffr_trigger_on"
+   ],
+   "pv_bus_fault": [
+    "fault2_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "ffr_trigger_on",
+    "fault2_clear",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ]
+  }
+ },
+ {
+  "design": "rob12",
+  "h": 0.002,
+  "kscale": 1.0,
+  "c": [
+   -7.073505067719792,
+   -1.6054873459889478,
+   -0.027439284403925512,
+   -1.6034954506576895,
+   -1.847771871215059,
+   -0.1990152522143651,
+   -0.5268627034567419,
+   -0.44745470589260294
+  ],
+  "maxc": -0.027439284403925512,
+  "vals": {
+   "fisl_nadir": 49.801747725328845,
+   "fisl_zenith": 50.07611406439247,
+   "fisl_vrec": 0.9199015252214365,
+   "bess_headroom": 0.09264949322802074,
+   "isl_nadir": 49.802743672994474,
+   "isl_rocof": 1.9725607155960745,
+   "pvf_vrec": 0.9526862703456742,
+   "pvf_settle": 0.027627264705369855
+  },
+  "n_events": {
+   "fault_islanding": 7,
+   "unintentional_islanding": 2,
+   "pv_bus_fault": 7
+  },
+  "events": {
+   "fault_islanding": [
+    "fault0_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "ffr_trigger_on",
+    "fault0_clear_open_pcc",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ],
+   "unintentional_islanding": [
+    "pcc_open",
+    "ffr_trigger_on"
+   ],
+   "pv_bus_fault": [
+    "fault2_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "ffr_trigger_on",
+    "fault2_clear",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ]
+  }
+ },
+ {
+  "design": "rob12",
+  "h": 0.002,
+  "kscale": 2.0,
+  "c": [
+   -7.073505067719792,
+   -1.6054878568571098,
+   -0.027439284403925512,
+   -1.604067398396893,
+   -1.8559693681196592,
+   -0.3757621053233329,
+   -0.7036091752840845,
+   -0.7237273528491922
+  ],
+  "maxc": -0.027439284403925512,
+  "vals": {
+   "fisl_nadir": 49.80203369919845,
+   "fisl_zenith": 50.07201531594017,
+   "fisl_vrec": 0.9375762105323333,
+   "bess_headroom": 0.09264949322802074,
+   "isl_nadir": 49.802743928428555,
+   "isl_rocof": 1.9725607155960745,
+   "pvf_vrec": 0.9703609175284085,
+   "pvf_settle": 0.013813632357540396
+  },
+  "n_events": {
+   "fault_islanding": 7,
+   "unintentional_islanding": 2,
+   "pv_bus_fault": 7
+  },
+  "events": {
+   "fault_islanding": [
+    "fault0_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "ffr_trigger_on",
+    "fault0_clear_open_pcc",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ],
+   "unintentional_islanding": [
+    "pcc_open",
+    "ffr_trigger_on"
+   ],
+   "pv_bus_fault": [
+    "fault2_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "ffr_trigger_on",
+    "fault2_clear",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ]
+  }
+ },
+ {
+  "design": "rob12",
+  "h": 0.002,
+  "kscale": 1000000000.0,
+  "c": [
+   -7.073505067719792,
+   -1.605487856880785,
+   -0.027439284403925512,
+   -1.6041033432419454,
+   -1.862037811295238,
+   -0.5525083951842757,
+   -0.8789114218994099,
+   -0.999999999196566
+  ],
+  "maxc": -0.027439284403925512,
+  "vals": {
+   "fisl_nadir": 49.80205167162097,
+   "fisl_zenith": 50.06898109435238,
+   "fisl_vrec": 0.9552508395184276,
+   "bess_headroom": 0.09264949322802074,
+   "isl_nadir": 49.80274392844039,
+   "isl_rocof": 1.9725607155960745,
+   "pvf_vrec": 0.987891142189941,
+   "pvf_settle": 4.017170015189732e-11
+  },
+  "n_events": {
+   "fault_islanding": 7,
+   "unintentional_islanding": 2,
+   "pv_bus_fault": 7
+  },
+  "events": {
+   "fault_islanding": [
+    "fault0_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "ffr_trigger_on",
+    "fault0_clear_open_pcc",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ],
+   "unintentional_islanding": [
+    "pcc_open",
+    "ffr_trigger_on"
+   ],
+   "pv_bus_fault": [
+    "fault2_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "ffr_trigger_on",
+    "fault2_clear",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ]
+  }
+ },
+ {
+  "design": "local",
+  "h": 0.001,
+  "kscale": 0.5,
+  "c": [
+   -12.935391032908258,
+   0.006345478902986201,
+   0.009931406988292757,
+   0.005131070062844856,
+   -1.9468058667576287,
+   0.22395100940632795,
+   -0.029146437757407995,
+   0.44754872680643404
+  ],
+  "maxc": 0.44754872680643404,
+  "vals": {
+   "fisl_nadir": 48.99743446496858,
+   "fisl_zenith": 50.026597066621186,
+   "fisl_vrec": 0.8776048990593672,
+   "bess_headroom": -0.49353910329082584,
+   "isl_nadir": 48.99682726054851,
+   "isl_rocof": 2.0099314069882928,
+   "pvf_vrec": 0.9029146437757408,
+   "pvf_settle": 0.0723774363403217
+  },
+  "n_events": {
+   "fault_islanding": 7,
+   "unintentional_islanding": 2,
+   "pv_bus_fault": 6
+  },
+  "events": {
+   "fault_islanding": [
+    "fault0_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "fault0_clear_open_pcc",
+    "gfm_limit_off",
+    "ffr_trigger_on",
+    "gfl_limit_off"
+   ],
+   "unintentional_islanding": [
+    "pcc_open",
+    "ffr_trigger_on"
+   ],
+   "pv_bus_fault": [
+    "fault2_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "fault2_clear",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ]
+  }
+ },
+ {
+  "design": "local",
+  "h": 0.001,
+  "kscale": 1.0,
+  "c": [
+   -12.935391032908258,
+   -0.026857527676725113,
+   0.0017786330993172506,
+   -0.027765688389578713,
+   -1.9734486208849376,
+   -0.16417845349392057,
+   -0.4154827528031324,
+   -0.156786315823398
+  ],
+  "maxc": 0.0017786330993172506,
+  "vals": {
+   "fisl_nadir": 49.01388284419479,
+   "fisl_zenith": 50.01327568955753,
+   "fisl_vrec": 0.9164178453493921,
+   "bess_headroom": -0.49353910329082584,
+   "isl_nadir": 49.01342876383836,
+   "isl_rocof": 2.0017786330993173,
+   "pvf_vrec": 0.9415482752803133,
+   "pvf_settle": 0.0421606842088301
+  },
+  "n_events": {
+   "fault_islanding": 7,
+   "unintentional_islanding": 2,
+   "pv_bus_fault": 6
+  },
+  "events": {
+   "fault_islanding": [
+    "fault0_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "fault0_clear_open_pcc",
+    "gfm_limit_off",
+    "ffr_trigger_on",
+    "gfl_limit_off"
+   ],
+   "unintentional_islanding": [
+    "pcc_open",
+    "ffr_trigger_on"
+   ],
+   "pv_bus_fault": [
+    "fault2_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "fault2_clear",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ]
+  }
+ },
+ {
+  "design": "local",
+  "h": 0.001,
+  "kscale": 2.0,
+  "c": [
+   -12.935391032908258,
+   -0.042629133870960345,
+   -0.00046354236403778337,
+   -0.04335346604641188,
+   -1.986735323058383,
+   -0.3582426728337962,
+   -0.6061032783093845,
+   -0.4434211445693857
+  ],
+  "maxc": -0.00046354236403778337,
+  "vals": {
+   "fisl_nadir": 49.021676733023206,
+   "fisl_zenith": 50.00663233847081,
+   "fisl_vrec": 0.9358242672833796,
+   "bess_headroom": -0.49353910329082584,
+   "isl_nadir": 49.02131456693548,
+   "isl_rocof": 1.9995364576359622,
+   "pvf_vrec": 0.9606103278309385,
+   "pvf_settle": 0.027828942771530717
+  },
+  "n_events": {
+   "fault_islanding": 7,
+   "unintentional_islanding": 2,
+   "pv_bus_fault": 6
+  },
+  "events": {
+   "fault_islanding": [
+    "fault0_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "fault0_clear_open_pcc",
+    "gfm_limit_off",
+    "ffr_trigger_on",
+    "gfl_limit_off"
+   ],
+   "unintentional_islanding": [
+    "pcc_open",
+    "ffr_trigger_on"
+   ],
+   "pv_bus_fault": [
+    "fault2_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "fault2_clear",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ]
+  }
+ },
+ {
+  "design": "local",
+  "h": 0.001,
+  "kscale": 1000000000.0,
+  "c": [
+   -12.935391032908258,
+   -0.056102207319966624,
+   -0.0009178209039077956,
+   -0.056578978155457094,
+   -1.9999999999734825,
+   -0.5514673649482693,
+   -0.7668173131334977,
+   -0.6878175157780655
+  ],
+  "maxc": -0.0009178209039077956,
+  "vals": {
+   "fisl_nadir": 49.02828948907773,
+   "fisl_zenith": 50.00000000001326,
+   "fisl_vrec": 0.955146736494827,
+   "bess_headroom": -0.49353910329082584,
+   "isl_nadir": 49.02805110365998,
+   "isl_rocof": 1.9990821790960922,
+   "pvf_vrec": 0.9766817313133498,
+   "pvf_settle": 0.015609124211096725
+  },
+  "n_events": {
+   "fault_islanding": 7,
+   "unintentional_islanding": 2,
+   "pv_bus_fault": 6
+  },
+  "events": {
+   "fault_islanding": [
+    "fault0_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "fault0_clear_open_pcc",
+    "gfm_limit_off",
+    "ffr_trigger_on",
+    "gfl_limit_off"
+   ],
+   "unintentional_islanding": [
+    "pcc_open",
+    "ffr_trigger_on"
+   ],
+   "pv_bus_fault": [
+    "fault2_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "fault2_clear",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ]
+  }
+ },
+ {
+  "design": "multistart",
+  "h": 0.001,
+  "kscale": 0.5,
+  "c": [
+   -7.519988507888128,
+   -1.5432972514413308,
+   0.01024553039705145,
+   -1.5431865571567585,
+   -1.7788810368269736,
+   0.2237506399826994,
+   -0.10048646700050123,
+   0.24332122052417665
+  ],
+  "maxc": 0.24332122052417665,
+  "vals": {
+   "fisl_nadir": 49.77159327857838,
+   "fisl_zenith": 50.11055948158651,
+   "fisl_vrec": 0.8776249360017301,
+   "bess_headroom": 0.048001149211187255,
+   "isl_nadir": 49.771648625720665,
+   "isl_rocof": 2.0102455303970514,
+   "pvf_vrec": 0.9100486467000501,
+   "pvf_settle": 0.062166061026208835
+  },
+  "n_events": {
+   "fault_islanding": 7,
+   "unintentional_islanding": 2,
+   "pv_bus_fault": 7
+  },
+  "events": {
+   "fault_islanding": [
+    "fault0_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "ffr_trigger_on",
+    "fault0_clear_open_pcc",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ],
+   "unintentional_islanding": [
+    "pcc_open",
+    "ffr_trigger_on"
+   ],
+   "pv_bus_fault": [
+    "fault2_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "ffr_trigger_on",
+    "fault2_clear",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ]
+  }
+ },
+ {
+  "design": "multistart",
+  "h": 0.001,
+  "kscale": 1.0,
+  "c": [
+   -7.519988507888128,
+   -1.5818891051192452,
+   0.0014520989406481277,
+   -1.5790721112663562,
+   -1.799324460220788,
+   -0.16437916239217976,
+   -0.4886162693842011,
+   -0.37833938958430985
+  ],
+  "maxc": 0.0014520989406481277,
+  "vals": {
+   "fisl_nadir": 49.78953605563318,
+   "fisl_zenith": 50.100337769889606,
+   "fisl_vrec": 0.916437916239218,
+   "bess_headroom": 0.048001149211187255,
+   "isl_nadir": 49.79094455255962,
+   "isl_rocof": 2.001452098940648,
+   "pvf_vrec": 0.9488616269384201,
+   "pvf_settle": 0.03108303052078451
+  },
+  "n_events": {
+   "fault_islanding": 7,
+   "unintentional_islanding": 2,
+   "pv_bus_fault": 7
+  },
+  "events": {
+   "fault_islanding": [
+    "fault0_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "ffr_trigger_on",
+    "fault0_clear_open_pcc",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ],
+   "unintentional_islanding": [
+    "pcc_open",
+    "ffr_trigger_on"
+   ],
+   "pv_bus_fault": [
+    "fault2_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "ffr_trigger_on",
+    "fault2_clear",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ]
+  }
+ },
+ {
+  "design": "multistart",
+  "h": 0.001,
+  "kscale": 2.0,
+  "c": [
+   -7.519988507888128,
+   -1.5964438304201565,
+   -0.00037294312876023916,
+   -1.5892325813012462,
+   -1.8085934246273752,
+   -0.3584440635014585,
+   -0.6826811705110802,
+   -0.6891696946385529
+  ],
+  "maxc": -0.00037294312876023916,
+  "vals": {
+   "fisl_nadir": 49.79461629065062,
+   "fisl_zenith": 50.09570328768631,
+   "fisl_vrec": 0.9358444063501459,
+   "bess_headroom": 0.048001149211187255,
+   "isl_nadir": 49.79822191521008,
+   "isl_rocof": 1.9996270568712398,
+   "pvf_vrec": 0.968268117051108,
+   "pvf_settle": 0.015541515268072353
+  },
+  "n_events": {
+   "fault_islanding": 7,
+   "unintentional_islanding": 2,
+   "pv_bus_fault": 7
+  },
+  "events": {
+   "fault_islanding": [
+    "fault0_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "ffr_trigger_on",
+    "fault0_clear_open_pcc",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ],
+   "unintentional_islanding": [
+    "pcc_open",
+    "ffr_trigger_on"
+   ],
+   "pv_bus_fault": [
+    "fault2_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "ffr_trigger_on",
+    "fault2_clear",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ]
+  }
+ },
+ {
+  "design": "multistart",
+  "h": 0.001,
+  "kscale": 1000000000.0,
+  "c": [
+   -7.519988507888128,
+   -1.6001297019909089,
+   -0.0006485099545443518,
+   -1.5946082036246025,
+   -1.8160416455409916,
+   -0.5525083951497123,
+   -0.87672445826808,
+   -0.999999998882954
+  ],
+  "maxc": -0.0006485099545443518,
+  "vals": {
+   "fisl_nadir": 49.7973041018123,
+   "fisl_zenith": 50.091979177229504,
+   "fisl_vrec": 0.9552508395149713,
+   "bess_headroom": 0.048001149211187255,
+   "isl_nadir": 49.800064850995454,
+   "isl_rocof": 1.9993514900454556,
+   "pvf_vrec": 0.987672445826808,
+   "pvf_settle": 5.5852301788763576e-11
+  },
+  "n_events": {
+   "fault_islanding": 7,
+   "unintentional_islanding": 2,
+   "pv_bus_fault": 7
+  },
+  "events": {
+   "fault_islanding": [
+    "fault0_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "ffr_trigger_on",
+    "fault0_clear_open_pcc",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ],
+   "unintentional_islanding": [
+    "pcc_open",
+    "ffr_trigger_on"
+   ],
+   "pv_bus_fault": [
+    "fault2_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "ffr_trigger_on",
+    "fault2_clear",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ]
+  }
+ },
+ {
+  "design": "rob12",
+  "h": 0.001,
+  "kscale": 0.5,
+  "c": [
+   -7.073505067719792,
+   -1.6032159907686605,
+   -0.025092251556028566,
+   -1.5917879074982721,
+   -1.8225358764735091,
+   0.22375065208633527,
+   -0.10409725655946889,
+   0.24332122024206385
+  ],
+  "maxc": 0.24332122024206385,
+  "vals": {
+   "fisl_nadir": 49.795893953749136,
+   "fisl_zenith": 50.088732061763245,
+   "fisl_vrec": 0.8776249347913665,
+   "bess_headroom": 0.09264949322802074,
+   "isl_nadir": 49.80160799538433,
+   "isl_rocof": 1.9749077484439714,
+   "pvf_vrec": 0.9104097256559469,
+   "pvf_settle": 0.062166061012103195
+  },
+  "n_events": {
+   "fault_islanding": 7,
+   "unintentional_islanding": 2,
+   "pv_bus_fault": 7
+  },
+  "events": {
+   "fault_islanding": [
+    "fault0_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "ffr_trigger_on",
+    "fault0_clear_open_pcc",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ],
+   "unintentional_islanding": [
+    "pcc_open",
+    "ffr_trigger_on"
+   ],
+   "pv_bus_fault": [
+    "fault2_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "ffr_trigger_on",
+    "fault2_clear",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ]
+  }
+ },
+ {
+  "design": "rob12",
+  "h": 0.001,
+  "kscale": 1.0,
+  "c": [
+   -7.073505067719792,
+   -1.6049339467118955,
+   -0.025092385288521202,
+   -1.5988984094250185,
+   -1.8443076239501153,
+   -0.16437915029050232,
+   -0.49222687199907744,
+   -0.37833938986642257
+  ],
+  "maxc": -0.025092385288521202,
+  "vals": {
+   "fisl_nadir": 49.79944920471251,
+   "fisl_zenith": 50.07784618802494,
+   "fisl_vrec": 0.9164379150290503,
+   "bess_headroom": 0.09264949322802074,
+   "isl_nadir": 49.80246697335595,
+   "isl_rocof": 1.9749076147114788,
+   "pvf_vrec": 0.9492226871999078,
+   "pvf_settle": 0.031083030506678874
+  },
+  "n_events": {
+   "fault_islanding": 7,
+   "unintentional_islanding": 2,
+   "pv_bus_fault": 7
+  },
+  "events": {
+   "fault_islanding": [
+    "fault0_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "ffr_trigger_on",
+    "fault0_clear_open_pcc",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ],
+   "unintentional_islanding": [
+    "pcc_open",
+    "ffr_trigger_on"
+   ],
+   "pv_bus_fault": [
+    "fault2_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "ffr_trigger_on",
+    "fault2_clear",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ]
+  }
+ },
+ {
+  "design": "rob12",
+  "h": 0.001,
+  "kscale": 2.0,
+  "c": [
+   -7.073505067719792,
+   -1.6050181158286705,
+   -0.025092385288985497,
+   -1.6014144380415019,
+   -1.854240948785403,
+   -0.35844405140369573,
+   -0.6862913957758832,
+   -0.6891696949206657
+  ],
+  "maxc": -0.025092385288985497,
+  "vals": {
+   "fisl_nadir": 49.80070721902075,
+   "fisl_zenith": 50.0728795256073,
+   "fisl_vrec": 0.9358444051403696,
+   "bess_headroom": 0.09264949322802074,
+   "isl_nadir": 49.802509057914335,
+   "isl_rocof": 1.9749076147110145,
+   "pvf_vrec": 0.9686291395775883,
+   "pvf_settle": 0.015541515253966713
+  },
+  "n_events": {
+   "fault_islanding": 7,
+   "unintentional_islanding": 2,
+   "pv_bus_fault": 7
+  },
+  "events": {
+   "fault_islanding": [
+    "fault0_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "ffr_trigger_on",
+    "fault0_clear_open_pcc",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ],
+   "unintentional_islanding": [
+    "pcc_open",
+    "ffr_trigger_on"
+   ],
+   "pv_bus_fault": [
+    "fault2_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "ffr_trigger_on",
+    "fault2_clear",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ]
+  }
+ },
+ {
+  "design": "rob12",
+  "h": 0.001,
+  "kscale": 1000000000.0,
+  "c": [
+   -7.073505067719792,
+   -1.605018477057797,
+   -0.025092385288985497,
+   -1.6025127359665703,
+   -1.8620491249998707,
+   -0.5525083951496368,
+   -0.878910418504737,
+   -0.9999999993532483
+  ],
+  "maxc": -0.025092385288985497,
+  "vals": {
+   "fisl_nadir": 49.801256367983285,
+   "fisl_zenith": 50.068975437500065,
+   "fisl_vrec": 0.9552508395149637,
+   "bess_headroom": 0.09264949322802074,
+   "isl_nadir": 49.8025092385289,
+   "isl_rocof": 1.9749076147110145,
+   "pvf_vrec": 0.9878910418504737,
+   "pvf_settle": 3.2337582523250747e-11
+  },
+  "n_events": {
+   "fault_islanding": 7,
+   "unintentional_islanding": 2,
+   "pv_bus_fault": 7
+  },
+  "events": {
+   "fault_islanding": [
+    "fault0_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "ffr_trigger_on",
+    "fault0_clear_open_pcc",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ],
+   "unintentional_islanding": [
+    "pcc_open",
+    "ffr_trigger_on"
+   ],
+   "pv_bus_fault": [
+    "fault2_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "ffr_trigger_on",
+    "fault2_clear",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ]
+  }
+ },
+ {
+  "design": "local",
+  "h": 0.0005,
+  "kscale": 0.5,
+  "c": [
+   -12.935391032908258,
+   0.013272080236362171,
+   0.016404062540467557,
+   0.012057328726612582,
+   -1.939887468614657,
+   0.29324438754853244,
+   0.04014435193492649,
+   0.5860231300077429
+  ],
+  "maxc": 0.5860231300077429,
+  "vals": {
+   "fisl_nadir": 48.993971335636694,
+   "fisl_zenith": 50.03005626569267,
+   "fisl_vrec": 0.8706755612451468,
+   "bess_headroom": -0.49353910329082584,
+   "isl_nadir": 48.99336395988182,
+   "isl_rocof": 2.0164040625404676,
+   "pvf_vrec": 0.8959855648065074,
+   "pvf_settle": 0.07930115650038715
+  },
+  "n_events": {
+   "fault_islanding": 7,
+   "unintentional_islanding": 2,
+   "pv_bus_fault": 6
+  },
+  "events": {
+   "fault_islanding": [
+    "fault0_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "fault0_clear_open_pcc",
+    "gfm_limit_off",
+    "ffr_trigger_on",
+    "gfl_limit_off"
+   ],
+   "unintentional_islanding": [
+    "pcc_open",
+    "ffr_trigger_on"
+   ],
+   "pv_bus_fault": [
+    "fault2_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "fault2_clear",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ]
+  }
+ },
+ {
+  "design": "local",
+  "h": 0.0005,
+  "kscale": 1.0,
+  "c": [
+   -12.935391032908258,
+   -0.023395411500800378,
+   0.004513003556616546,
+   -0.02430387579751425,
+   -1.969989894815754,
+   -0.12953179980840668,
+   -0.38083848639370865,
+   -0.08752597949894567
+  ],
+  "maxc": 0.004513003556616546,
+  "vals": {
+   "fisl_nadir": 49.01215193789876,
+   "fisl_zenith": 50.01500505259212,
+   "fisl_vrec": 0.9129531799808407,
+   "bess_headroom": -0.49353910329082584,
+   "isl_nadir": 49.0116977057504,
+   "isl_rocof": 2.0045130035566165,
+   "pvf_vrec": 0.9380838486393709,
+   "pvf_settle": 0.04562370102505272
+  },
+  "n_events": {
+   "fault_islanding": 7,
+   "unintentional_islanding": 2,
+   "pv_bus_fault": 6
+  },
+  "events": {
+   "fault_islanding": [
+    "fault0_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "fault0_clear_open_pcc",
+    "gfm_limit_off",
+    "ffr_trigger_on",
+    "gfl_limit_off"
+   ],
+   "unintentional_islanding": [
+    "pcc_open",
+    "ffr_trigger_on"
+   ],
+   "pv_bus_fault": [
+    "fault2_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "fault2_clear",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ]
+  }
+ },
+ {
+  "design": "local",
+  "h": 0.0005,
+  "kscale": 2.0,
+  "c": [
+   -12.935391032908258,
+   -0.04089913417688251,
+   0.00042937584893776304,
+   -0.041623747013886714,
+   -1.9850063773953224,
+   -0.34091938187975734,
+   -0.5887818454117133,
+   -0.4087774966118238
+  ],
+  "maxc": 0.00042937584893776304,
+  "vals": {
+   "fisl_nadir": 49.02081187350694,
+   "fisl_zenith": 50.00749681130234,
+   "fisl_vrec": 0.9340919381879758,
+   "bess_headroom": -0.49353910329082584,
+   "isl_nadir": 49.02044956708844,
+   "isl_rocof": 2.0004293758489378,
+   "pvf_vrec": 0.9588781845411714,
+   "pvf_settle": 0.029561125169408814
+  },
+  "n_events": {
+   "fault_islanding": 7,
+   "unintentional_islanding": 2,
+   "pv_bus_fault": 6
+  },
+  "events": {
+   "fault_islanding": [
+    "fault0_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "fault0_clear_open_pcc",
+    "gfm_limit_off",
+    "ffr_trigger_on",
+    "gfl_limit_off"
+   ],
+   "unintentional_islanding": [
+    "pcc_open",
+    "ffr_trigger_on"
+   ],
+   "pv_bus_fault": [
+    "fault2_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "fault2_clear",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ]
+  }
+ },
+ {
+  "design": "local",
+  "h": 0.0005,
+  "kscale": 1000000000.0,
+  "c": [
+   -12.935391032908258,
+   -0.0561022149988446,
+   -0.000920804981603851,
+   -0.05657897455063221,
+   -1.9999999999700293,
+   -0.5514673944449855,
+   -0.7668172512082494,
+   -0.6878226619569929
+  ],
+  "maxc": -0.000920804981603851,
+  "vals": {
+   "fisl_nadir": 49.028289487275316,
+   "fisl_zenith": 50.000000000014985,
+   "fisl_vrec": 0.9551467394444986,
+   "bess_headroom": -0.49353910329082584,
+   "isl_nadir": 49.02805110749942,
+   "isl_rocof": 1.9990791950183961,
+   "pvf_vrec": 0.976681725120825,
+   "pvf_settle": 0.015608866902150353
+  },
+  "n_events": {
+   "fault_islanding": 7,
+   "unintentional_islanding": 2,
+   "pv_bus_fault": 6
+  },
+  "events": {
+   "fault_islanding": [
+    "fault0_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "fault0_clear_open_pcc",
+    "gfm_limit_off",
+    "ffr_trigger_on",
+    "gfl_limit_off"
+   ],
+   "unintentional_islanding": [
+    "pcc_open",
+    "ffr_trigger_on"
+   ],
+   "pv_bus_fault": [
+    "fault2_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "fault2_clear",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ]
+  }
+ },
+ {
+  "design": "multistart",
+  "h": 0.0005,
+  "kscale": 0.5,
+  "c": [
+   -7.519988507888128,
+   -1.5363738621279452,
+   0.016164320460919868,
+   -1.5362533140670251,
+   -1.771955138038308,
+   0.29304409166627354,
+   -0.03119302113421596,
+   0.3817509562463972
+  ],
+  "maxc": 0.3817509562463972,
+  "vals": {
+   "fisl_nadir": 49.76812665703351,
+   "fisl_zenith": 50.114022430980846,
+   "fisl_vrec": 0.8706955908333727,
+   "bess_headroom": 0.048001149211187255,
+   "isl_nadir": 49.76818693106397,
+   "isl_rocof": 2.01616432046092,
+   "pvf_vrec": 0.9031193021134216,
+   "pvf_settle": 0.06908754781231986
+  },
+  "n_events": {
+   "fault_islanding": 7,
+   "unintentional_islanding": 2,
+   "pv_bus_fault": 7
+  },
+  "events": {
+   "fault_islanding": [
+    "fault0_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "ffr_trigger_on",
+    "fault0_clear_open_pcc",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ],
+   "unintentional_islanding": [
+    "pcc_open",
+    "ffr_trigger_on"
+   ],
+   "pv_bus_fault": [
+    "fault2_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "ffr_trigger_on",
+    "fault2_clear",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ]
+  }
+ },
+ {
+  "design": "multistart",
+  "h": 0.0005,
+  "kscale": 1.0,
+  "c": [
+   -7.519988507888128,
+   -1.5784578137599254,
+   0.0037318905167160743,
+   -1.5756130383959857,
+   -1.7958635776911507,
+   -0.12973243483344832,
+   -0.45396954764239106,
+   -0.3091245216851247
+  ],
+  "maxc": 0.0037318905167160743,
+  "vals": {
+   "fisl_nadir": 49.78780651919799,
+   "fisl_zenith": 50.102068211154425,
+   "fisl_vrec": 0.9129732434833449,
+   "bess_headroom": 0.048001149211187255,
+   "isl_nadir": 49.78922890687996,
+   "isl_rocof": 2.003731890516716,
+   "pvf_vrec": 0.9453969547642391,
+   "pvf_settle": 0.034543773915743765
+  },
+  "n_events": {
+   "fault_islanding": 7,
+   "unintentional_islanding": 2,
+   "pv_bus_fault": 7
+  },
+  "events": {
+   "fault_islanding": [
+    "fault0_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "ffr_trigger_on",
+    "fault0_clear_open_pcc",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ],
+   "unintentional_islanding": [
+    "pcc_open",
+    "ffr_trigger_on"
+   ],
+   "pv_bus_fault": [
+    "fault2_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "ffr_trigger_on",
+    "fault2_clear",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ]
+  }
+ },
+ {
+  "design": "multistart",
+  "h": 0.0005,
+  "kscale": 2.0,
+  "c": [
+   -7.519988507888128,
+   -1.5948760780345879,
+   0.00031365902906310694,
+   -1.5875431151981445,
+   -1.8068656944490016,
+   -0.34112069800610434,
+   -0.6653578108319158,
+   -0.6545622606508857
+  ],
+  "maxc": 0.00031365902906310694,
+  "vals": {
+   "fisl_nadir": 49.79377155759907,
+   "fisl_zenith": 50.0965671527755,
+   "fisl_vrec": 0.9341120698006105,
+   "bess_headroom": 0.048001149211187255,
+   "isl_nadir": 49.797438039017294,
+   "isl_rocof": 2.000313659029063,
+   "pvf_vrec": 0.9665357810831916,
+   "pvf_settle": 0.017271886967455713
+  },
+  "n_events": {
+   "fault_islanding": 7,
+   "unintentional_islanding": 2,
+   "pv_bus_fault": 7
+  },
+  "events": {
+   "fault_islanding": [
+    "fault0_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "ffr_trigger_on",
+    "fault0_clear_open_pcc",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ],
+   "unintentional_islanding": [
+    "pcc_open",
+    "ffr_trigger_on"
+   ],
+   "pv_bus_fault": [
+    "fault2_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "ffr_trigger_on",
+    "fault2_clear",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ]
+  }
+ },
+ {
+  "design": "multistart",
+  "h": 0.0005,
+  "kscale": 1000000000.0,
+  "c": [
+   -7.519988507888128,
+   -1.6001287160885624,
+   -0.0006435804428122083,
+   -1.594662757985546,
+   -1.8160472173048419,
+   -0.55250839511506,
+   -0.8767244786262363,
+   -0.9999999988188465
+  ],
+  "maxc": -0.0006435804428122083,
+  "vals": {
+   "fisl_nadir": 49.79733137899277,
+   "fisl_zenith": 50.09197639134758,
+   "fisl_vrec": 0.955250839511506,
+   "bess_headroom": 0.048001149211187255,
+   "isl_nadir": 49.80006435804428,
+   "isl_rocof": 1.9993564195571878,
+   "pvf_vrec": 0.9876724478626236,
+   "pvf_settle": 5.905767680314859e-11
+  },
+  "n_events": {
+   "fault_islanding": 7,
+   "unintentional_islanding": 2,
+   "pv_bus_fault": 7
+  },
+  "events": {
+   "fault_islanding": [
+    "fault0_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "ffr_trigger_on",
+    "fault0_clear_open_pcc",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ],
+   "unintentional_islanding": [
+    "pcc_open",
+    "ffr_trigger_on"
+   ],
+   "pv_bus_fault": [
+    "fault2_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "ffr_trigger_on",
+    "fault2_clear",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ]
+  }
+ },
+ {
+  "design": "rob12",
+  "h": 0.0005,
+  "kscale": 0.5,
+  "c": [
+   -7.073505067719792,
+   -1.5975249169224668,
+   -0.02394382460010469,
+   -1.5853741881644794,
+   -1.8156079125600115,
+   0.2930441037055631,
+   -0.034803948683116426,
+   0.3817509560475732
+  ],
+  "maxc": 0.3817509560475732,
+  "vals": {
+   "fisl_nadir": 49.79268709408224,
+   "fisl_zenith": 50.092196043719994,
+   "fisl_vrec": 0.8706955896294437,
+   "bess_headroom": 0.09264949322802074,
+   "isl_nadir": 49.79876245846123,
+   "isl_rocof": 1.9760561753998953,
+   "pvf_vrec": 0.9034803948683117,
+   "pvf_settle": 0.06908754780237866
+  },
+  "n_events": {
+   "fault_islanding": 7,
+   "unintentional_islanding": 2,
+   "pv_bus_fault": 7
+  },
+  "events": {
+   "fault_islanding": [
+    "fault0_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "ffr_trigger_on",
+    "fault0_clear_open_pcc",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ],
+   "unintentional_islanding": [
+    "pcc_open",
+    "ffr_trigger_on"
+   ],
+   "pv_bus_fault": [
+    "fault2_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "ffr_trigger_on",
+    "fault2_clear",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ]
+  }
+ },
+ {
+  "design": "rob12",
+  "h": 0.0005,
+  "kscale": 1.0,
+  "c": [
+   -7.073505067719792,
+   -1.6031657261741117,
+   -0.02448527431391101,
+   -1.5956604601225877,
+   -1.8408415212906846,
+   -0.12973242279609387,
+   -0.45758028927970207,
+   -0.30912452188394873
+  ],
+  "maxc": -0.02448527431391101,
+  "vals": {
+   "fisl_nadir": 49.797830230061294,
+   "fisl_zenith": 50.07957923935466,
+   "fisl_vrec": 0.9129732422796094,
+   "bess_headroom": 0.09264949322802074,
+   "isl_nadir": 49.801582863087056,
+   "isl_rocof": 1.975514725686089,
+   "pvf_vrec": 0.9457580289279702,
+   "pvf_settle": 0.034543773905802565
+  },
+  "n_events": {
+   "fault_islanding": 7,
+   "unintentional_islanding": 2,
+   "pv_bus_fault": 7
+  },
+  "events": {
+   "fault_islanding": [
+    "fault0_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "ffr_trigger_on",
+    "fault0_clear_open_pcc",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ],
+   "unintentional_islanding": [
+    "pcc_open",
+    "ffr_trigger_on"
+   ],
+   "pv_bus_fault": [
+    "fault2_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "ffr_trigger_on",
+    "fault2_clear",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ]
+  }
+ },
+ {
+  "design": "rob12",
+  "h": 0.0005,
+  "kscale": 2.0,
+  "c": [
+   -7.073505067719792,
+   -1.604649068366598,
+   -0.024500510361256334,
+   -1.5995291559490141,
+   -1.852508111227067,
+   -0.34112068597262013,
+   -0.6689681772132217,
+   -0.6545622608497098
+  ],
+  "maxc": -0.024500510361256334,
+  "vals": {
+   "fisl_nadir": 49.79976457797451,
+   "fisl_zenith": 50.07374594438647,
+   "fisl_vrec": 0.934112068597262,
+   "bess_headroom": 0.09264949322802074,
+   "isl_nadir": 49.8023245341833,
+   "isl_rocof": 1.9754994896387437,
+   "pvf_vrec": 0.9668968177213222,
+   "pvf_settle": 0.01727188695751451
+  },
+  "n_events": {
+   "fault_islanding": 7,
+   "unintentional_islanding": 2,
+   "pv_bus_fault": 7
+  },
+  "events": {
+   "fault_islanding": [
+    "fault0_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "ffr_trigger_on",
+    "fault0_clear_open_pcc",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ],
+   "unintentional_islanding": [
+    "pcc_open",
+    "ffr_trigger_on"
+   ],
+   "pv_bus_fault": [
+    "fault2_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "ffr_trigger_on",
+    "fault2_clear",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ]
+  }
+ },
+ {
+  "design": "rob12",
+  "h": 0.0005,
+  "kscale": 1000000000.0,
+  "c": [
+   -7.073505067719792,
+   -1.604900106731364,
+   -0.024500533656819812,
+   -1.6017182408383945,
+   -1.8620510851855983,
+   -0.5525083951149834,
+   -0.878910166225263,
+   -0.9999999990558386
+  ],
+  "maxc": -0.024500533656819812,
+  "vals": {
+   "fisl_nadir": 49.8008591204192,
+   "fisl_zenith": 50.0689744574072,
+   "fisl_vrec": 0.9552508395114984,
+   "bess_headroom": 0.09264949322802074,
+   "isl_nadir": 49.80245005336568,
+   "isl_rocof": 1.9754994663431802,
+   "pvf_vrec": 0.9878910166225263,
+   "pvf_settle": 4.7208073346946494e-11
+  },
+  "n_events": {
+   "fault_islanding": 7,
+   "unintentional_islanding": 2,
+   "pv_bus_fault": 7
+  },
+  "events": {
+   "fault_islanding": [
+    "fault0_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "ffr_trigger_on",
+    "fault0_clear_open_pcc",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ],
+   "unintentional_islanding": [
+    "pcc_open",
+    "ffr_trigger_on"
+   ],
+   "pv_bus_fault": [
+    "fault2_on",
+    "gfm_limit_on",
+    "gfl_limit_on",
+    "ffr_trigger_on",
+    "fault2_clear",
+    "gfm_limit_off",
+    "gfl_limit_off"
+   ]
+  }
+ }
+]

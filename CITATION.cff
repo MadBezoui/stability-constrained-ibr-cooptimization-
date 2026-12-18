@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "Event-aware trajectory sensitivities for inverter-dominated power systems: code, data and reproduction scripts"
+type: software
+authors:
+  - family-names: Touhami
+    given-names: Yousouf
+    affiliation: "University of Tamanghasset, Tamanghasset, Algeria"
+  - family-names: Bezoui
+    given-names: Madani
+    affiliation: "LINEACT, CESI, Campus de Nancy, France"
+  - family-names: Guidoum
+    given-names: Arselane
+    affiliation: "University of Tamanghasset, Tamanghasset, Algeria"
+repository-code: "https://github.com/MadBezoui/stability-constrained-ibr-cooptimization-"
+license: MIT
+abstract: >-
+  Sensitivity-augmented simulation of hybrid differential-algebraic models of inverter-dominated power systems with
+  parameter-dependent event instants (fault clearing, current limiting, fast frequency response), and its use in
+  stability-constrained co-optimization of grid-forming and grid-following converters. Includes the simulator, the
+  benchmark models (a grid-forming converter on an infinite bus, a three-bus microgrid, the PNNL enhanced IEEE 39-bus
+  system), the optimizers, all experiments and their raw results, and the data provenance needed to reproduce them.
+keywords:
+  - trajectory sensitivity
+  - hybrid systems
+  - grid-forming inverters
+  - stability-constrained optimization
+  - power system dynamics
+  - automatic differentiation

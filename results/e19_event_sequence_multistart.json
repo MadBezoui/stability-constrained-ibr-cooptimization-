@@ -1,0 +1,109 @@
+{
+ "u": [
+  -0.5519988507888116,
+  0.9999999999999998,
+  1.0,
+  48.62957742341263,
+  0.15,
+  0.5999999999999989
+ ],
+ "eps": [
+  1e-06,
+  0.0001,
+  0.001,
+  0.01,
+  0.03,
+  0.1
+ ],
+ "K": 20,
+ "cases": [
+  {
+   "xi": [
+    0.6,
+    1.0,
+    1.0,
+    0.15
+   ],
+   "n_events": {
+    "fault_islanding": 7,
+    "unintentional_islanding": 2,
+    "pv_bus_fault": 7
+   },
+   "ok": {
+    "fault_islanding": true,
+    "unintentional_islanding": true,
+    "pv_bus_fault": true
+   },
+   "margin_state_ms": {
+    "fault_islanding": 0.5750929695843467,
+    "unintentional_islanding": 0.11048549521603945,
+    "pv_bus_fault": 0.08613550154234417
+   },
+   "same": {
+    "1e-06": {
+     "fault_islanding": 20,
+     "unintentional_islanding": 20,
+     "pv_bus_fault": 20
+    },
+    "0.0001": {
+     "fault_islanding": 20,
+     "unintentional_islanding": 20,
+     "pv_bus_fault": 20
+    },
+    "0.001": {
+     "fault_islanding": 20,
+     "unintentional_islanding": 20,
+     "pv_bus_fault": 20
+    },
+    "0.01": {
+     "fault_islanding": 20,
+     "unintentional_islanding": 4,
+     "pv_bus_fault": 18
+    },
+    "0.03": {
+     "fault_islanding": 9,
+     "unintentional_islanding": 3,
+     "pv_bus_fault": 3
+    },
+    "0.1": {
+     "fault_islanding": 2,
+     "unintentional_islanding": 2,
+     "pv_bus_fault": 0
+    }
+   },
+   "same_names": {
+    "1e-06": {
+     "fault_islanding": 20,
+     "unintentional_islanding": 20,
+     "pv_bus_fault": 20
+    },
+    "0.0001": {
+     "fault_islanding": 20,
+     "unintentional_islanding": 20,
+     "pv_bus_fault": 20
+    },
+    "0.001": {
+     "fault_islanding": 20,
+     "unintentional_islanding": 20,
+     "pv_bus_fault": 20
+    },
+    "0.01": {
+     "fault_islanding": 20,
+     "unintentional_islanding": 20,
+     "pv_bus_fault": 20
+    },
+    "0.03": {
+     "fault_islanding": 20,
+     "unintentional_islanding": 20,
+     "pv_bus_fault": 20
+    },
+    "0.1": {
+     "fault_islanding": 20,
+     "unintentional_islanding": 20,
+     "pv_bus_fault": 20
+    }
+   }
+  }
+ ],
+ "wall": 55.246028423309326
+}

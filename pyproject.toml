@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "varsens"
+version = "0.1.0"
+description = "Event-aware trajectory sensitivities for hybrid DAE models of inverter-dominated power systems, and stability-constrained co-optimization"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [
+  { name = "Yousouf Touhami" },
+  { name = "Madani Bezoui" },
+  { name = "Arselane Guidoum" },
+]
+dependencies = ["jax", "numpy", "scipy", "pandas", "matplotlib"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.urls]
+Repository = "https://github.com/MadBezoui/stability-constrained-ibr-cooptimization-"
+
+[tool.setuptools.packages.find]
+include = ["varsens*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

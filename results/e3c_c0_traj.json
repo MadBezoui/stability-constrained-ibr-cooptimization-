@@ -1,0 +1,48 @@
+{
+ "C0_0pct/bus16_fault_line_trip": {
+  "ok": true,
+  "n_events": 2,
+  "coi_nadir": 60.0,
+  "t_nadir": 0.0,
+  "f_end": 60.171589764258194,
+  "agc0": 0.0,
+  "agc_change_MW": 0.033361897618809824,
+  "machine_min_Hz": [
+   59.91286202374672,
+   60.0
+  ],
+  "t_machine_min": 1.655
+ },
+ "C0_0pct/gen32_trip": {
+  "ok": true,
+  "n_events": 1,
+  "coi_nadir": 59.54922163293211,
+  "t_nadir": 6.515000000000001,
+  "f_end": 59.585041527048226,
+  "agc0": 0.0,
+  "agc_change_MW": 0.04455637594105357,
+  "machine_min_Hz": [
+   59.46147476095761,
+   60.0
+  ],
+  "t_machine_min": 5.97
+ },
+ "C3_65pct/bus16_fault_line_trip": {
+  "ok": true,
+  "n_events": 86,
+  "coi_nadir": 60.0,
+  "t_nadir": 0.0,
+  "f_end": 60.02670342800232,
+  "agc0": 0.001285878887456306,
+  "agc_change_MW": 0.00590420353293031
+ },
+ "C3_65pct/gen32_trip": {
+  "ok": true,
+  "n_events": 1,
+  "coi_nadir": 59.78293039488069,
+  "t_nadir": 5.325,
+  "f_end": 59.78358009846007,
+  "agc0": 0.001285878887456306,
+  "agc_change_MW": 0.025698209091297875
+ }
+}

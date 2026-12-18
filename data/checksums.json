@@ -1,0 +1,74 @@
+{
+  "pnnl39": {
+    "description": "PNNL enhanced IEEE 39-bus system with inverter-based resources (PSS/E RAW and PSLF DYD files)",
+    "repository": "https://github.com/pnnltestsystem/Enhanced-IEEE-39-Bus-System-with-Inverter-based-Resources-on-Multi-Time-Scale-Platforms",
+    "commit": "f187cc4980bff013f2582a2c1caaa4ab1bec6abc",
+    "accessed": "2026-12-17",
+    "license": "none declared in the repository",
+    "files": {
+      "pnnl39/IEEE39bus_original_Modified_v34.raw": {
+        "path_in_repository": "Enhanced IEEE 39-Bus System/PSLF/IEEE39bus_original_Modified_v34.raw",
+        "bytes": 29391,
+        "sha256": "4ccf18aa2ca5202fc90b577db7ab75a6c0370d9ef0fa880794e64a5078afdbb8"
+      },
+      "pnnl39/IEEE39_2.dyd": {
+        "path_in_repository": "Enhanced IEEE 39-Bus System/PSLF/IEEE39_2.dyd",
+        "bytes": 4229,
+        "sha256": "d047679f8babdf04acbc15a62769b3e578bc4a6501af478aa69825c4e61725d1"
+      }
+    }
+  },
+  "rtsgmlc": {
+    "description": "RTS-GMLC: day-ahead and real-time PV time series and generator capacities",
+    "repository": "https://github.com/GridMod/RTS-GMLC",
+    "commit": "3ece0d3725c844056132393ee252b3083dd4eab4",
+    "accessed": "2026-12-17",
+    "license": "none declared in the repository",
+    "files": {
+      "rtsgmlc/RTS_Data/timeseries_data_files/PV/DAY_AHEAD_pv.csv": {
+        "path_in_repository": "RTS_Data/timeseries_data_files/PV/DAY_AHEAD_pv.csv",
+        "bytes": 842651,
+        "sha256": "bfede6e558df5ea0f244b6326940a4ee0b95138643aa8a062897c67134c9c185"
+      },
+      "rtsgmlc/RTS_Data/timeseries_data_files/PV/REAL_TIME_pv.csv": {
+        "path_in_repository": "RTS_Data/timeseries_data_files/PV/REAL_TIME_pv.csv",
+        "bytes": 10163294,
+        "sha256": "ae45e0114d88302520acae1c7bb278e3fdfd2691a932c13667f60a27145e0836"
+      },
+      "rtsgmlc/RTS_Data/SourceData/gen.csv": {
+        "path_in_repository": "RTS_Data/SourceData/gen.csv",
+        "bytes": 32451,
+        "sha256": "988466f29132b73739de60c9204dd4a2a9ceb0adf572e5966c086611272f4068"
+      }
+    }
+  },
+  "opsd": {
+    "description": "Open Power System Data, time series package, hourly resolution (German load actual and day-ahead forecast)",
+    "url": "https://data.open-power-system-data.org/time_series/2020-10-06/time_series_60min_singleindex.csv",
+    "doi": "10.25832/time_series/2020-10-06",
+    "version": "2020-10-06",
+    "accessed": "2026-12-17",
+    "license": "CC BY 4.0 (OPSD terms; underlying load data from the ENTSO-E Transparency Platform)",
+    "files": {
+      "opsd/time_series_60min_singleindex.csv": {
+        "bytes": 130339665,
+        "sha256": "6a7f2bc571314cbf9c321cc03437691cd4be95c3a6f075e60ff99e8035c704c8"
+      }
+    }
+  },
+  "pmu_lbnl": {
+    "description": "LBNL distribution PMU event library (used only by experiment E6)",
+    "repository": "https://github.com/LBNL-ETA/pmu_event_library",
+    "commit": "87765a5daef19e4a5809c0db18500e95ebb2db81",
+    "accessed": "2026-12-17",
+    "license": "BSD-style, see license.txt in the repository (copied to data/raw/pmu_lbnl/license.txt)",
+    "tree": {
+      "directory": "pmu_lbnl/Event_Library",
+      "n_files": 256,
+      "bytes": 17489635,
+      "tree_sha256": "64db2e38c9503f9564e70764a7ce473c7d0da15987c322212d3fec00e47c7389",
+      "tree_definition": "SHA-256 of the lines '<path relative to pmu_lbnl, with />' TAB '<file SHA-256>' LF, sorted by path"
+    },
+    "license_file_sha256": "f3aa0f0a9dc555682cc9e84d49231c9e2d767aacf528f957b05a285f51271452"
+  }
+}

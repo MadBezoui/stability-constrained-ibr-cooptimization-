@@ -1,0 +1,8 @@
+# Versions used for every reported result (Python 3.13). The looser requirements are in pyproject.toml.
+jax==0.12.1
+jaxlib==0.12.1
+numpy==2.5.3
+scipy==1.18.1
+pandas==3.0.5
+matplotlib==3.11.2
+pytest==9.1.1
