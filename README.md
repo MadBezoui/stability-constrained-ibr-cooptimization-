@@ -6,7 +6,10 @@ grid-following (GFL) converters.
 
 The code accompanies the manuscript *Event-Aware Trajectory Sensitivities for Robust Stability-Constrained
 Co-Optimization of Inverter-Dominated Power Systems* by Y. Touhami, M. Bezoui and A. Guidoum.
-Publication details and the archived release (DOI) will be added here.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25391080.svg)](https://doi.org/10.5281/zenodo.25391080)
+
+The code is archived on Zenodo (release v1.0.0, DOI [10.5281/zenodo.25391080](https://doi.org/10.5281/zenodo.25391080)). Publication details will be added here once the manuscript is published.
 
 ## What this repository contains
 
@@ -211,8 +214,12 @@ minute). The tests that need the PNNL files are skipped until `python data/fetch
 
 ## Citation
 
-Please cite the manuscript and, once available, the archived release of this repository (see
-[`CITATION.cff`](CITATION.cff); GitHub's "Cite this repository" button uses it).
+Please cite the manuscript and the archived release of this repository:
+
+> Touhami, Y., Bezoui, M., Guidoum, A. (2026). *Event-aware trajectory sensitivities for inverter-dominated power
+> systems: code, data and reproduction scripts* (v1.0.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25391080
+
+The same metadata are in [`CITATION.cff`](CITATION.cff); GitHub's "Cite this repository" button uses it.
 
 ## License
 

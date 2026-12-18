@@ -16,6 +16,7 @@ repository-code: "https://github.com/MadBezoui/stability-constrained-ibr-cooptim
 license: MIT
 version: 1.0.0
 date-released: 2026-12-18
+doi: 10.5281/zenodo.25391080
 abstract: >-
   Sensitivity-augmented simulation of hybrid differential-algebraic models of inverter-dominated power systems with
   parameter-dependent event instants (fault clearing, current limiting, fast frequency response), and its use in
