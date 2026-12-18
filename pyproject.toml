@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "varsens"
-version = "0.1.0"
+version = "1.0.0"
 description = "Event-aware trajectory sensitivities for hybrid DAE models of inverter-dominated power systems, and stability-constrained co-optimization"
 readme = "README.md"
 requires-python = ">=3.11"
