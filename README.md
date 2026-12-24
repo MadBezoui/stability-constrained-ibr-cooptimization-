@@ -9,7 +9,9 @@ Co-Optimization of Inverter-Dominated Power Systems* by Y. Touhami, M. Bezoui an
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25391080.svg)](https://doi.org/10.5281/zenodo.25391080)
 
-The code is archived on Zenodo (release v1.0.0, DOI [10.5281/zenodo.25391080](https://doi.org/10.5281/zenodo.25391080)). Publication details will be added here once the manuscript is published.
+Every release is archived on Zenodo with its own DOI. Release v1.0.0 is
+[10.5281/zenodo.25391080](https://doi.org/10.5281/zenodo.25391080); its Zenodo page lists the later versions. Publication
+details will be added here once the manuscript is published.
 
 ## What this repository contains
 
@@ -21,7 +23,7 @@ The code is archived on Zenodo (release v1.0.0, DOI [10.5281/zenodo.25391080](ht
   release with hysteresis, fast-frequency-response triggers) are handled, including event cascades and consistent
   re-initialization of the algebraic variables. Jacobians come from JAX automatic differentiation.
   `event_aware=False` drops every event-time term, which is the "continuous-only" ablation used in the study.
-- **Three benchmark levels**
+- **Three benchmark levels**, which the manuscript calls one converter, the microgrid and the 39-bus system
   1. *Level 1*: one GFM converter on an infinite bus with a fault and a current limit (`varsens/models/smib.py`).
   2. *Level 2*: an illustrative three-bus microgrid with a grid-forming battery (with a fast-frequency-response
      reserve) and a grid-following PV plant, with three contingencies: unintentional islanding, a fault followed by
@@ -46,10 +48,12 @@ All numbers come from the files in `results/`; the script that produced each one
 | Question | Result | Source |
 |---|---|---|
 | Are the sensitivities correct? | Level 1: relative error against central finite differences (FD) of the same discrete trajectory 8e-8 at h = 4 ms and at most 1.6e-5 at h = 2 ms, where the clearing instant falls on a grid point and the method returns the left one-sided derivative (backward FD agrees to 5e-7). Without event terms the clearing-time sensitivity is missed entirely (relative error 1.0). | `e1_sensitivity.json`, `e20_event_windows.json` |
+| Do they survive many events? | Level 3, case C3 with the bus-16 fault, 86 events: relative error below 5e-6 for all 17 parameters, against Richardson-extrapolated FD. Without event terms, the errors are 0.33 to 0.93. | `e30_c3_sensitivities.json` |
+| How do they compare with classical jump conditions? | Level 2, five step sizes from 0.5 to 8 ms: relative error at most 3e-8 at every step, against 3e-8 to 1e-5 for the jump conditions of the continuous model, whose error shrinks with the step. Without event terms, the error is 0.025 at one test point and 0.19 at the other, whatever the step. | `e29_jump_conditions.json` |
 | What does a sensitivity cost? | 1.5 to 2.2 plain simulations for all parameters at once on the 39-bus runs that complete (up to 84 % IBR), i.e. a speed-up of 5 to 23 over central FD for 5 to 21 parameters. | `e3_timing_clean.json` |
-| Does it speed up co-optimization? | Level 2, local optimum J = 0.11899: 48 simulations (SLSQP) or 87 (trust-region SQP) with event-aware gradients, against 1131 for the same trust-region SQP with central FD. COBYLA reaches it in 309 simulations; differential evolution needs 1920 and ends at J = 0.1106. | `e2_*.json` |
-| Do event terms change the optimum? | Multi-start with event-aware gradients finds J = 0.0829, 30 % below the local optimum. | `e2_multistart.json` |
-| Do scenario designs help? | Violation probability on 1000 independent Monte Carlo samples: 68 % for the nominal design; 4.5 to 17 % for designs trained on twelve samples, depending on the training sample (four training seeds). The improvement is not monotone in the number of training samples. | `e4_summary.json`, `e11_summary.json` |
+| Does it speed up co-optimization? | Level 2, inertia design (local optimum, J = 0.11899): 48 simulations (SLSQP) or 87 (trust-region SQP) with event-aware gradients, against 1131 for the same trust-region SQP with central FD. COBYLA reaches it in 309 simulations; differential evolution needs 1920 and ends at J = 0.1106. | `e2_*.json` |
+| Do event terms change the optimum? | From five starts, event-aware gradients find the reserve design, J = 0.0829, 30 % below the inertia design; without event terms, none of the five starts does. | `e2_multistart.json` |
+| Do scenario designs help? | Violation probability on 1000 independent Monte Carlo samples: 68 % for the nominal design (the reserve design); 4.5 to 17 % for robust designs trained on twelve samples, depending on the training sample (four training seeds). The improvement is not monotone in the number of training samples. | `e4_summary.json`, `e11_summary.json` |
 | What goes wrong at Level 3? | A frequency-only design loses synchronism after the bus-16 fault at every step size and limiter regularization tested; the fault-constrained optimization stalls (KKT residual 1.0), and the post-fault limiter cycling is not converged under step refinement. Level 3 is therefore reported as a numerical stress test. | `e13`, `e16`, `e22`, `e23` |
 
 ## Installation
@@ -108,7 +112,7 @@ varsens/                 the library
   uncertainty/data.py    empirical forecast-error pools used by the scenario programs
   cases.py               problem definitions: Level-2 microgrid and Level-3 IEEE 39-bus cases
   paths.py               locations of the input data
-experiments/             one script per experiment (E1 ... E23b), plus figure and table generation
+experiments/             one script per experiment (E1 ... E30), plus figure (fig_*.py) and table generation
 results/                 raw outputs of every experiment (JSON/NPZ/CSV) used in the manuscript
 data/                    fetch_data.py, checksums.json and a README on the third-party datasets
 tests/                   pytest suite
@@ -121,8 +125,18 @@ env.sh                   thread settings used for the reported timings
 anything:
 
 ```bash
-python experiments/make_paper_figures.py out/      # writes out/figs/*.pdf and out/tables/*.tex from results/
+python experiments/make_summaries.py out           # summaries of the robust designs (results/e4_summary.json, e11_summary.json)
+for f in worked_example level1 gradcheck landscape responses robust level3_sens level3; do
+    python experiments/fig_$f.py out               # figures (LaTeX with helvet and sfmath is needed)
+done
+python experiments/e28_design_table.py out         # table of the microgrid designs
+python experiments/make_tables.py out              # tables comparing the gradients and the solvers
+python experiments/make_extra_tables.py out        # further tables of the supplement
 ```
+
+The figures go to `out/figs`, the tables of the paper to `out/tables` and those of the supplement to
+`out/supplement/tables_s`. The figure of the 39-bus network reads the PNNL files (see below); all others need only
+`results/`.
 
 To recompute, fetch the data first and build the uncertainty pools:
 
@@ -149,17 +163,24 @@ by earlier ones (E4, E11, E12, E14, E16-E19 from `e2_multistart.json`; E13, E15,
 | E12 | `python experiments/e12_mg_h_kappa.py A` and `B` | Level 2: dependence of the designs on the step size and the smoothing parameter |
 | E18 | `python experiments/e18_failure_counts.py slsqp\|trsqp\|ms\|rob <N> <seed>` | Failed simulations in the Level-2 optimizations |
 | E19 | `python experiments/e19_event_sequence.py` then `python experiments/e19_summary.py` | Is the event sequence of the final designs stable under perturbation? |
+| E24 | `python experiments/e24_design_landscape.py <worker> <n_workers>`, then `merge`, `refine <worker> <n_workers>` and `merge` | Level 2: best objective for each inertia and FFR reserve |
+| E25 | `python experiments/e25_multistart_paths.py ve` and `ve_naive` | Level 2: iterates of the multi-start runs with and without event terms |
+| E26 | `python experiments/e26_indicator_slices.py` | Level 2: nadir and RoCoF along the inertia, with the slopes given by each gradient |
+| E29 | `python experiments/e29_jump_conditions.py` | Level 2: moving mesh points against the jump conditions of the continuous model, for five step sizes |
 | E4 | `python experiments/e4_robust.py train det`, `train rob <N>`, `test <tag> <i0> <i1>` | Nominal and scenario designs; out-of-sample test on 1000 Monte Carlo samples (two chunks of 500) |
 | E11 | `python experiments/e11_robust_replications.py <N> <seed>` | Scenario designs over independent training samples |
+| E28 | `python experiments/e28_design_table.py` | Level 2: all designs and their response to islanding |
 | E7 | `python experiments/e7_small_signal.py` | Eigenvalues of the reduced Jacobian before and after optimization |
 | E6 | `python experiments/e6_pmu_plausibility.py` | Plausibility of the simulated disturbances against PMU events (needs `pmu_lbnl`) |
 | E3 | `python experiments/e3_ieee39.py opt C3_65pct slsqp` (frequency-only design, E3b); `python experiments/e3_timing_clean.py` (cost of a sensitivity run); `python experiments/e3c_c0_traj.py` (all-synchronous reference) | Level 3: cost, frequency-only optimization |
 | E9, E9b | `python experiments/e9_ieee39_naive.py`, `python experiments/e9b_c3_fd_eps.py` | Level 3: continuous-only sensitivities; dependence of central FD on its step |
 | E21 | `python experiments/e21_c3_reference.py` | Level 3: Richardson-extrapolated FD reference for the C3 fault |
+| E30 | `python experiments/e30_c3_sensitivities.py <worker> <n_workers>`, then `merge` | Level 3: sensitivities through the limiter events after the fault, for all parameters |
 | E10 | `python experiments/e10_ieee39_fault_opt.py [trsqp\|slsqp]` | Level 3: co-optimization with both contingencies (stalls) |
 | E15 | `python experiments/e15_fail_penalty.py <1\|5\|20>` | Level 3: the failure penalty does not change the iterates |
 | E13, E13b, E13c | `python experiments/e13_ieee39_regularization.py`, `e13b_initial_h_traces.py`, `e13c_freqonly_trace.py` | Level 3: post-fault behavior vs limiter hysteresis and step size |
 | E22 | `python experiments/e22_loss_of_synchronism.py [cap]` | Level 3: chronology of the frequency-only design after the fault |
+| E27 | `python experiments/e27_c3_angles.py` | Level 3: angles after the fault, initial and frequency-only designs |
 | E23, E23b | `python experiments/e23_final_iterate_failures.py [K]`, `python experiments/e23b_descent_direction.py` | Level 3: failures near the stalled final iterate |
 | E8, E8b, E8c | `python experiments/e8_paper_traces.py`, `e8b_mg_power.py`, `e8c_ieee39_C3.py` | Time-domain traces for the figures |
 
@@ -170,8 +191,10 @@ machine, so the values are indicative). Level-1 experiments take minutes, the Le
 
 ## Data
 
-No third-party data are stored in this repository. `python data/fetch_data.py` downloads the pinned versions from their
-original hosts into `data/raw/` and verifies SHA-256 checksums (`python data/fetch_data.py --check` only verifies).
+The repository contains no third-party dataset; its only third-party content is the set of bus coordinates used to draw
+the 39-bus network (`data/layout/`, from pandapower, BSD 3-clause). `python data/fetch_data.py` downloads the pinned
+versions of the datasets from their original hosts into `data/raw/` and verifies SHA-256 checksums
+(`python data/fetch_data.py --check` only verifies).
 
 | Dataset | Used for | Version | License |
 |---|---|---|---|
@@ -214,14 +237,17 @@ minute). The tests that need the PNNL files are skipped until `python data/fetch
 
 ## Citation
 
-Please cite the manuscript and the archived release of this repository:
+Please cite the manuscript and the archived release that you used:
 
 > Touhami, Y., Bezoui, M., Guidoum, A. (2026). *Event-aware trajectory sensitivities for inverter-dominated power
-> systems: code, data and reproduction scripts* (v1.0.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25391080
+> systems: code, data and reproduction scripts* (v1.1.0) [Software]. Zenodo.
+
+The DOI of each version is on the [Zenodo page](https://doi.org/10.5281/zenodo.25391080) of the project.
 
 The same metadata are in [`CITATION.cff`](CITATION.cff); GitHub's "Cite this repository" button uses it.
 
 ## License
 
 The code and the results in this repository are released under the [MIT License](LICENSE). Third-party datasets keep
-their own terms (see [Data](#data)); they are not part of this repository.
+their own terms (see [Data](#data)); they are not part of this repository. The bus coordinates in `data/layout/` are
+covered by the license file next to them.

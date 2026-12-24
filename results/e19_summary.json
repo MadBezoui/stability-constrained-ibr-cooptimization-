@@ -1,6 +1,6 @@
 {
  "local": {
-  "label": "local optimum",
+  "label": "inertia design",
   "rows": {
    "1e-06": {
     "names": 1.0,
@@ -38,7 +38,7 @@
   "K": 20
  },
  "multistart": {
-  "label": "multi-start optimum",
+  "label": "reserve design",
   "rows": {
    "1e-06": {
     "names": 1.0,
@@ -76,7 +76,7 @@
   "K": 20
  },
  "rob3": {
-  "label": "scenario N=3",
+  "label": "robust design, N=3",
   "rows": {
    "0.0001": {
     "names": 1.0,
@@ -99,7 +99,7 @@
   "K": 6
  },
  "rob6": {
-  "label": "scenario N=6",
+  "label": "robust design, N=6",
   "rows": {
    "0.0001": {
     "names": 1.0,
@@ -122,7 +122,7 @@
   "K": 6
  },
  "rob12": {
-  "label": "scenario N=12",
+  "label": "robust design, N=12",
   "rows": {
    "0.0001": {
     "names": 1.0,
@@ -145,7 +145,7 @@
   "K": 6
  },
  "rob24": {
-  "label": "scenario N=24",
+  "label": "robust design, N=24",
   "rows": {
    "0.0001": {
     "names": 1.0,

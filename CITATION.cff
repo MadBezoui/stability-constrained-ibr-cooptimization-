@@ -14,9 +14,8 @@ authors:
     affiliation: "University of Tamanghasset, Tamanghasset, Algeria"
 repository-code: "https://github.com/MadBezoui/stability-constrained-ibr-cooptimization-"
 license: MIT
-version: 1.0.0
-date-released: 2026-12-18
-doi: 10.5281/zenodo.25391080
+version: 1.1.0
+date-released: 2026-12-24
 abstract: >-
   Sensitivity-augmented simulation of hybrid differential-algebraic models of inverter-dominated power systems with
   parameter-dependent event instants (fault clearing, current limiting, fast frequency response), and its use in

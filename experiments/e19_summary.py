@@ -2,8 +2,8 @@
 (names and order; names, order and grid intervals) and the closest approach of an independent state event to a grid point."""
 import json, sys
 R = sys.argv[1] if len(sys.argv) > 1 else "results"
-designs = [("local", "local optimum"), ("multistart", "multi-start optimum"), ("rob3", "scenario N=3"),
-           ("rob6", "scenario N=6"), ("rob12", "scenario N=12"), ("rob24", "scenario N=24")]
+designs = [("local", "inertia design"), ("multistart", "reserve design"), ("rob3", "robust design, N=3"),
+           ("rob6", "robust design, N=6"), ("rob12", "robust design, N=12"), ("rob24", "robust design, N=24")]
 out = {}
 for key, label in designs:
     d = json.load(open(f"{R}/e19_event_sequence_{key}.json"))

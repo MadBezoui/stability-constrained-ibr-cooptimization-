@@ -2,7 +2,7 @@
 
 usage: python experiments/make_extra_tables.py <out_dir>
 
-Writes <out_dir>/tab_s_*.tex (rows only, ``&``-separated, ready to be \\input between \\midrule and \\bottomrule):
+Writes <out_dir>/supplement/tables_s/tab_s_*.tex (rows only, ``&``-separated, ready to be \\input between \\midrule and \\bottomrule):
 
   tab_s_windows    E20  Level 1: errors outside / inside the +-3h windows around events
   tab_s_tcbranch   E20  Level 1: clearing time on a grid point, forward / backward / central FD
@@ -21,7 +21,7 @@ import sys
 
 import numpy as np
 
-OUT = sys.argv[1] if len(sys.argv) > 1 else "out_extra"
+OUT = (sys.argv[1] if len(sys.argv) > 1 else "out") + "/supplement/tables_s"
 R = "results"
 os.makedirs(OUT, exist_ok=True)
 
@@ -80,9 +80,9 @@ write("tab_s_rich", lines)
 
 # ------------------------------------------------------------------------------------------------ E18
 lines = []
-for tag, label in [("slsqp", "SLSQP, local"), ("trsqp", "TR-SQP, local"), ("ms", "SLSQP, five starts"),
-                   ("rob_3_s1000", "scenario design, $N=3$"), ("rob_6_s1000", "scenario design, $N=6$"),
-                   ("rob_12_s1000", "scenario design, $N=12$"), ("rob_24_s1000", "scenario design, $N=24$")]:
+for tag, label in [("slsqp", "SLSQP, one start"), ("trsqp", "TR-SQP, one start"), ("ms", "SLSQP, five starts"),
+                   ("rob_3_s1000", "robust design, $N=3$"), ("rob_6_s1000", "robust design, $N=6$"),
+                   ("rob_12_s1000", "robust design, $N=12$"), ("rob_24_s1000", "robust design, $N=24$")]:
     d = load(f"e18_failures_{tag}")
     lines.append(f"{label} & {d['n_calls']} & {d['n_failed']} " + r"\\")
 write("tab_s_fail", lines)
@@ -151,13 +151,13 @@ write("tab_s_gradfun", lines)
 # ------------------------------------------------------------------------------------------------ all scenario designs
 e4 = load("e4_summary")
 e11 = load("e11_summary")
-rows = [("nominal", "--", e4["det"])]
+rows = [("reserve design", "--", e4["det"])]
 for n, k in [(3, "rob3"), (6, "rob6"), (12, "rob12"), (24, "rob24")]:
     rows.append((str(n), "1000", e4[k]))
 for n in ["3", "12", "24"]:
     for r in e11[n]:
         rows.append((n, str(r["seed"]), r))
-order = {"nominal": 0, "3": 1, "6": 2, "12": 3, "24": 4}
+order = {"reserve design": 0, "3": 1, "6": 2, "12": 3, "24": 4}
 rows.sort(key=lambda t: (order[t[0]], t[1]))
 lines = []
 for n, seed, r in rows:
@@ -182,4 +182,4 @@ for name, spec in man.items():
         lines.append(f"\\texttt{{{tname}}} & \\texttt{{{ver}}} & \\path{{Event_Library}} ({t['n_files']} files, tree digest) & "
                      f"\\texttt{{\\seqsplit{{{t['tree_sha256']}}}}} " + r"\\")
 write("tab_s_data", lines)
-print("extra tables written to", OUT)
+print("tables written to", OUT)

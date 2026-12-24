@@ -1,7 +1,7 @@
 # Data
 
-This repository does not redistribute third-party data. The experiments read four public datasets, which are fetched
-from their original hosts at pinned versions and verified against SHA-256 checksums.
+This repository does not redistribute the datasets behind the experiments. The experiments read four public datasets,
+which are fetched from their original hosts at pinned versions and verified against SHA-256 checksums.
 
 ```bash
 python data/fetch_data.py                  # pnnl39, rtsgmlc, opsd   (needed by every experiment except E6)
@@ -26,6 +26,13 @@ the access date, the license as found at that date, and the SHA-256 and size of 
 
 Where a dataset declares no license, its files are not copied into this repository; only the commit, the file names and
 the checksums are. Please consult the original repositories for their terms.
+
+## Network layout
+
+`layout/ieee39_layout.json` holds the bus coordinates used to draw the 39-bus network (`experiments/fig_level3_sens.py`).
+They are the coordinates of `case39` in [pandapower](https://github.com/e2nIEE/pandapower) 2.14.11, rounded, with buses
+numbered from 1 to 39; the BSD 3-clause license of pandapower is in `layout/LICENSE-pandapower.txt`. They play no role in
+the simulations.
 
 ## Derived data
 
